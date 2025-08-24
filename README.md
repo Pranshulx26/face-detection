@@ -2,6 +2,9 @@
 
 This project demonstrates a comprehensive deep learning pipeline for building and deploying a real-time face detection system. The solution is presented as a professional portfolio piece, showcasing skills in data generation, model development with TensorFlow, and deployment using Gradio.
 
+### 🚀 Live Demo  
+Try the interactive app here: [Real-Time Face Detection on Hugging Face 🤗](https://huggingface.co/spaces/Pranshulx26/face-detection)
+
 ### **Key Features**
 
 * **Data Generation:** A custom dataset of facial images was created using OpenCV.  
